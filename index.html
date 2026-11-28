@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="description" content="Furniture made for the feeling of home. Discover considered pieces, natural materials and a slower way to live.">
+  <title>FORME — Furniture for the feeling of home</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%2336463b'/%3E%3Ctext x='50' y='70' font-size='66' text-anchor='middle' fill='%23f5f2eb' font-family='Georgia'%3EF%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+    <div class="brand-lockup"><a class="wordmark" href="#home" aria-label="Forme home">FORME<span class="wordmark-dot">.</span></a><span class="header-owner">BUKENYA RAYMOND</span></div>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#collection">Shop all</a>
+      <a href="#collection" data-nav-filter="Sofas">Living</a>
+      <a href="#collection" data-nav-filter="Tables">Tables</a>
+      <a href="#story">Our approach</a>
+    </nav>
+    <div class="header-tools">
+      <button class="icon-button search-toggle" aria-label="Focus product search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+      </button>
+      <button class="cart-trigger" aria-label="Open shopping bag">Bag <span class="cart-count" aria-live="polite">0</span></button>
+      <button class="menu-toggle icon-button" aria-label="Open navigation" aria-expanded="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg>
+      </button>
+    </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A softer kind of statement</p>
+        <h1>Make room<br>for <em>feeling.</em></h1>
+        <p class="hero-description">Furniture with a little more soul. Thoughtfully chosen pieces that make coming home the best part of the day.</p>
+        <a class="button button-dark" href="#collection">Explore the collection <span aria-hidden="true">↗</span></a>
+        <div class="hero-footnote"><span>01 / 03</span><span class="footnote-line"></span><span>Living, considered</span></div>
+      </div>
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="images/Fraser-3-Piece-Modular-Sectional-With-Slipper-White-large-image-.webp" alt="Soft, white modular sectional in a considered living space" width="2000" height="2000">
+        <div class="hero-image-caption"><span>01</span><span>The Fraser Modular · in soft white</span></div>
+        <div class="hero-stamp" aria-hidden="true"><span>LIVE</span><span>WITH</span><span>INTENTION</span></div>
+      </div>
+    </section>
+
+    <section class="intro-strip" aria-label="Our philosophy">
+      <p>Good things take up space.</p>
+      <span class="intro-divider"></span>
+      <p>Make yours count.</p>
+      <span class="intro-aside">Designed for the everyday, and all the moments in between.</span>
+    </section>
+
+    <section class="collection section-shell" id="collection">
+      <div class="container">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">The considered collection</p>
+          <h2>Pieces to <em>come home to.</em></h2>
+        </div>
+        <label class="search-field">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+          <input id="product-search" type="search" placeholder="Find your piece" aria-label="Search furniture">
+        </label>
+      </div>
+      <div class="collection-toolbar">
+        <div class="filter-list" role="group" aria-label="Filter products by category">
+          <button class="filter-button is-active" data-filter="All" aria-pressed="true">Everything <span>10</span></button>
+          <button class="filter-button" data-filter="Sofas" aria-pressed="false">Sofas</button>
+          <button class="filter-button" data-filter="Tables" aria-pressed="false">Tables</button>
+          <button class="filter-button" data-filter="Seating" aria-pressed="false">Seating</button>
+          <button class="filter-button" data-filter="Storage" aria-pressed="false">Storage</button>
+        </div>
+        <span class="result-count" id="result-count" aria-live="polite">Showing 10 pieces</span>
+      </div>
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-name="Sven tufted velvet sectional" data-category="Sofas" data-price="12009000">
+          <div class="product-image-wrap"><img src="images/Sven-100-Tufted-Velvet-Left-Sectional-Plush-Pacific-Brown.webp" alt="Sven tufted velvet sectional in rich brown" width="481" height="481"><span class="product-tag">Bestseller</span><button class="add-to-bag-button" aria-label="Add Sven sectional to bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button><button class="quick-view" data-quick-view>Quick view</button></div>
+          <div class="product-meta"><div><h3>Sven Velvet Sectional</h3><p>Plush Pacific · Left-facing</p></div><span class="product-price">UGX 12,009,000</span></div>
+        </article>
+        <article class="product-card" data-name="Rue nook modular sectional" data-category="Sofas" data-price="15622000">
+          <div class="product-image-wrap"><img src="images/Rue-Nook-Modular-Sectional-Off-White-large-image-.webp" alt="Rue Nook modular sectional in off-white fabric" width="2000" height="2000"><span class="product-tag">Made for slow days</span><button class="add-to-bag-button" aria-label="Add Rue Nook sectional to bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button><button class="quick-view" data-quick-view>Quick view</button></div>
+          <div class="product-meta"><div><h3>Rue Nook Modular</h3><p>Performance linen · Chalk</p></div><span class="product-price">UGX 15,622,000</span></div>
+        </article>
+        <article class="product-card" data-name="Quinn sectional oatmeal" data-category="Sofas" data-price="13323000">
+          <div class="product-image-wrap"><img src="images/Quinn-Sectional-Oatmeal-large-imag.webp" alt="Quinn sectional in warm oatmeal upholstery" width="2000" height="2000"><button class="add-to-bag-button" aria-label="Add Quinn sectional to bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button><button class="quick-view" data-quick-view>Quick view</button></div>
+          <div class="product-meta"><div><h3>Quinn Sectional</h3><p>Textured weave · Oatmeal</p></div><span class="product-price">UGX 13,323,000</span></div>
+        </article>
+        <article class="product-card" data-name="Lotus deep chair and a half" data-category="Seating" data-price="6899000">
+          <div class="product-image-wrap"><img src="images/Lotus-Deep-Chair-and-a-Half-large-image.webp" alt="Deep Lotus chair and a half" width="800" height="800"><span class="product-tag">One-of-a-kind comfort</span><button class="add-to-bag-button" aria-label="Add Lotus chair to bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button><button class="quick-view" data-quick-view>Quick view</button></div>
+          <div class="product-meta"><div><h3>Lotus Chair &amp; a Half</h3><p>Deep-seat comfort · Natural</p></div><span class="product-price">UGX 6,899,000</span></div>
+        </article>
+        <article class="product-card" data-name="Link accent table" data-category="Tables" data-price="1971000">
+          <div class="product-image-wrap"><img src="images/Link-Accent-Table.webp" alt="Sculptural Link accent table" width="481" height="481"><button class="add-to-bag-button" aria-label="Add Link accent table to bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button><button class="quick-view" data-quick-view>Quick view</button></div>
+          <div class="product-meta"><div><h3>Link Accent Table</h3><p>Solid wood · Natural oak</p></div><span class="product-price">UGX 1,971,000</span></div>
+        </article>
+        <article class="product-card" data-name="Lamu cabinet" data-category="Storage" data-price="7848000">
+          <div class="product-image-wrap"><img src="images/Lamu-Cabine.webp" alt="Sculptural Lamu cabinet" width="481" height="481"><span class="product-tag">New arrival</span><button class="add-to-bag-button" aria-label="Add Lamu cabinet to bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button><button class="quick-view" data-quick-view>Quick view</button></div>
+          <div class="product-meta"><div><h3>Lamu Cabinet</h3><p>Hand-finished · Warm walnut</p></div><span class="product-price">UGX 7,848,000</span></div>
+        </article>
+        <article class="product-card" data-name="Fraser modular sectional" data-category="Sofas" data-price="14199000">
+          <div class="product-image-wrap"><img src="images/Fraser-3-Piece-Modular-Sectional-With-Slipper-White-large-image-.webp" alt="Fraser three-piece modular sectional in white" width="2000" height="2000"><button class="add-to-bag-button" aria-label="Add Fraser sectional to bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button><button class="quick-view" data-quick-view>Quick view</button></div>
+          <div class="product-meta"><div><h3>Fraser Modular</h3><p>Three-piece · Slipper white</p></div><span class="product-price">UGX 14,199,000</span></div>
+        </article>
+        <article class="product-card" data-name="Delta oval outdoor dining table" data-category="Tables" data-price="9034000">
+          <div class="product-image-wrap"><img src="images/Delta-Oval-Outdoor-Dining-Table-Natural-large-ima.webp" alt="Delta oval dining table in natural finish" width="2000" height="2000"><span class="product-tag">For gathering</span><button class="add-to-bag-button" aria-label="Add Delta dining table to bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button><button class="quick-view" data-quick-view>Quick view</button></div>
+          <div class="product-meta"><div><h3>Delta Oval Dining Table</h3><p>Outdoor-ready · Natural teak</p></div><span class="product-price">UGX 9,034,000</span></div>
+        </article>
+        <article class="product-card" data-name="Chill high gloss media console" data-category="Storage" data-price="6169000">
+          <div class="product-image-wrap"><img src="images/Chill-60-White-High-Gloss-Media-Console-large-image.webp" alt="Chill white high-gloss media console" width="800" height="800"><button class="add-to-bag-button" aria-label="Add Chill console to bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button><button class="quick-view" data-quick-view>Quick view</button></div>
+          <div class="product-meta"><div><h3>Chill Media Console</h3><p>Clean lines · High-gloss white</p></div><span class="product-price">UGX 6,169,000</span></div>
+        </article>
+        <article class="product-card" data-name="Butler brass accent table" data-category="Tables" data-price="2847000">
+          <div class="product-image-wrap"><img src="images/Butler-Brass-Accent-Table-large-image.webp" alt="Butler accent table with brass finish" width="2100" height="2100"><span class="product-tag">Small-space hero</span><button class="add-to-bag-button" aria-label="Add Butler table to bag"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 13H6L5 8Z"></path><path d="M9 8V6a3 3 0 0 1 6 0v2"></path></svg></button><button class="quick-view" data-quick-view>Quick view</button></div>
+          <div class="product-meta"><div><h3>Butler Accent Table</h3><p>Brushed brass · Sculptural</p></div><span class="product-price">UGX 2,847,000</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No pieces found. Try a different search or category.</p>
+      </div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="container">
+      <div class="story-image"><img src="images/Delta-Oval-Outdoor-Dining-Table-Natural-large-ima.webp" alt="Natural wood furniture made for slow, shared moments" width="2000" height="2000"><span class="story-image-note">A place for everyone.</span></div>
+      <div class="story-copy">
+        <p class="eyebrow">Less, but more meaningful</p>
+        <h2>Live with<br><em>intention.</em></h2>
+        <p>We believe a home is built in the small things: the chair you reach for, the table where everyone gathers, the quiet comfort of a room that feels like you.</p>
+        <p>So we choose enduring shapes, honest materials, and pieces that earn their place in your everyday.</p>
+        <a class="text-link" href="#collection">Find your forever piece <span aria-hidden="true">↗</span></a>
+        <span class="story-index">FORME / THE WAY WE LIVE</span>
+      </div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container">
+      <p class="eyebrow">A little note from home</p>
+      <h2>Good things, <em>occasionally.</em></h2>
+      <p>New pieces, thoughtful spaces, and a softer way to live — sent with care.</p>
+      <form class="newsletter-form" id="newsletter-form">
+        <label class="visually-hidden" for="email-address">Your email address</label>
+        <input id="email-address" name="email" type="email" placeholder="Your email address" required>
+        <button type="submit">Count me in <span aria-hidden="true">↗</span></button>
+      </form>
+      <p class="newsletter-feedback" id="newsletter-feedback" aria-live="polite"></p>
+      <span class="newsletter-flower" aria-hidden="true">✳</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand"><a class="wordmark" href="#home">FORME<span class="wordmark-dot">.</span></a><p>Make room for feeling.</p><a class="creator-name" href="#home">BUKENYA RAYMOND</a></div>
+      <div class="footer-links"><p class="footer-label">Explore</p><a href="#collection">Shop the collection</a><a href="#story">Our approach</a><a href="#home">Back to the top ↑</a></div>
+      <div class="footer-links"><p class="footer-label">A note from us</p><p>Thoughtful things, for the place you call home.</p><a href="mailto:hello@forme.example">Say hello ↗</a></div>
+    </div>
+    <div class="footer-bottom"><span>© 2026 FORME. MADE FOR LIVING.</span><span class="student-id">BAIT/26W/U/A0279</span><span>GOOD DESIGN. GOOD DAYS.</span></div>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping bag" aria-modal="true" role="dialog" aria-hidden="true">
+    <div class="drawer-heading"><div><p class="eyebrow">Your considered choices</p><h2>Your bag <span id="drawer-count">(0)</span></h2></div><button class="drawer-close icon-button" aria-label="Close shopping bag">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><span aria-hidden="true">✳</span><p>Your bag is taking a quiet moment.</p><button class="text-link continue-shopping">Explore the collection ↗</button></div>
+    <div class="drawer-footer" id="drawer-footer" hidden><div class="subtotal-row"><span>Subtotal</span><strong id="cart-subtotal">UGX 0</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="button button-dark checkout-button">Continue to checkout <span aria-hidden="true">↗</span></button><p class="checkout-feedback" id="checkout-feedback" aria-live="polite"></p></div>
+  </aside>
+
+  <dialog class="quick-view-dialog" id="quick-view-dialog">
+    <button class="dialog-close icon-button" aria-label="Close product details">×</button>
+    <img id="quick-view-image" alt="">
+    <div class="quick-view-copy"><p class="eyebrow">A closer look</p><h2 id="quick-view-title"></h2><p id="quick-view-description"></p><strong id="quick-view-price"></strong><button class="button button-dark" id="quick-view-add">Add to bag <span aria-hidden="true">↗</span></button></div>
+  </dialog>
+</body>
+</html>
